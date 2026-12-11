@@ -106,3 +106,7 @@ step; do not create another release yourself.
 
 The workflow rejects malformed, `-dev`, zero-numbered RC, and mismatched tags.
 It packages only files admitted by the `files` field.
+
+## Contributing
+
+See the [contributing guide](CONTRIBUTING.md) for the branching workflow.
